@@ -18,6 +18,10 @@ Walls and the Dev Tools console (`tp` / `tpa` between players, host `pos`).
 
 Both players need the **same release**: the game only links when the builds match.
 
+**Crash reports** (you choose, asked once): if the game crashes, a report zip is saved in `save\crash-reports` (both
+players' logs, the version and where it crashed; IP addresses and your Windows user name taken out) and its folder
+opened. Nothing is sent by itself: send the zip to rebel. Change the answer in `save\crash-reports.txt` (yes / no).
+
 The HD textures come from each player's own `mods\HD Textures` and `mods\Remastered Textures` folders (they are
 too big for the zip). Both players should have the same copies: a different texture pack can draw the town clock
 or the dungeon mini-map from the wrong part of its picture. To check, close the game and rename
