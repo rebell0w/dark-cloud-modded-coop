@@ -12,8 +12,9 @@ Walls and the Dev Tools console (`tp` / `tpa` between players, host `pos`).
 2. Download the zip from **Releases** and unzip it into your `Chronicle` folder, so you get
    `Chronicle\mods\Dark Cloud Co-op Graphics`. Delete the old folder's `game` first if you are updating
    (keep `save`).
-3. Run `Make HD texture data.bat` (again after every update: it also puts in the mods' own models and data),
-   then `Play Dark Cloud Co-op.exe`.
+3. Run `Play Dark Cloud Co-op.exe`. The first time, and after every update, it first makes the HD data
+   (`port\run\data_gfx`: your game data, the texture packs and the mods' own models and maps) in a window of its own;
+   close any other Dark Cloud that is running first.
 
 Both players need the **same release**: the game only links when the builds match.
 
