@@ -2,8 +2,9 @@
 
 [Dark Cloud Co-op](https://github.com/Jepjr/Dark-Cloud-Co-op) (online co-op for the Chronicle PC port of
 Dark Cloud, by Jepjr) built with mods from [dark-cloud-mods](https://github.com/rebell0w/dark-cloud-mods):
-Modern Grass & Relief, HD and Remastered Textures, Seasons, Weather, Distant Hills, Game Fixes and the
-Dev Tools console (`tp` / `tpa` between players).
+Modern Grass & Relief, HD and Remastered Textures, Shader Packs, Seasons, Weather, Distant Hills, Game Fixes,
+Modern Movement, Modern Camera, Companions of Terra, Fishing Overhaul, Instruments, More Dungeons, Beyond the
+Walls and the Dev Tools console (`tp` / `tpa` between players, host `pos`).
 
 ## Play (no Mod Manager)
 
@@ -11,9 +12,16 @@ Dev Tools console (`tp` / `tpa` between players).
 2. Download the zip from **Releases** and unzip it into your `Chronicle` folder, so you get
    `Chronicle\mods\Dark Cloud Co-op Graphics`. Delete the old folder's `game` first if you are updating
    (keep `save`).
-3. Run `Make HD texture data.bat` once, then `Play Dark Cloud Co-op.exe`.
+3. Run `Make HD texture data.bat` (again after every update: it also puts in the mods' own models and data),
+   then `Play Dark Cloud Co-op.exe`.
 
 Both players need the **same release**: the game only links when the builds match.
+
+The HD textures come from each player's own `mods\HD Textures` and `mods\Remastered Textures` folders (they are
+too big for the zip). Both players should have the same copies: a different texture pack can draw the town clock
+or the dungeon mini-map from the wrong part of its picture. To check, close the game and rename
+`Chronicle\port\run\data_gfx\textures\gedit\system` and `...\textures\dun\mpd_pack` (they are links: the
+originals stay as they are); if the clock and map look right then, swap texture packs with the other player.
 
 ## Build it yourself (Mod Manager)
 
@@ -21,5 +29,5 @@ With the [Dark Cloud Mod Manager](https://github.com/rebell0w/dark-cloud-mod-man
 press **Co-op Build & Play**. It builds co-op from every enabled mod made for co-op, leaves the rest out
 (it lists them), and writes `Modded Co-op.zip` to send to a friend.
 
-Left out for now (they would put the two games out of step): Beyond the Walls, More Dungeons, Companions,
-Modern Movement, Modern Camera, Fishing Overhaul, Instruments, Shader Packs.
+In co-op: only player 1 plays an instrument (from the controller; a PC or MIDI keyboard only makes sound), fishing
+uses the town ponds (no river or placed spots), and Beyond the Walls plays without its own music.
