@@ -3,8 +3,8 @@
 [Dark Cloud Co-op](https://github.com/Jepjr/Dark-Cloud-Co-op) (online co-op for the Chronicle PC port of
 Dark Cloud, by Jepjr) built with mods from [dark-cloud-mods](https://github.com/rebell0w/dark-cloud-mods):
 Modern Grass & Relief, HD and Remastered Textures, Shader Packs, Seasons, Weather, Distant Hills, Game Fixes,
-Modern Movement, Modern Camera, Modern Sky, Companions of Terra, Fishing Overhaul, Georama Plus, Norune Farmyard,
-Remastered World Map, Waving Cloth, More Options, Instruments, More Dungeons, Beyond the Walls and the Dev Tools
+Modern Movement, Modern Camera, First Person Combat, Modern Sky, Companions of Terra, Fishing Overhaul, Georama Plus,
+Norune Farmyard, Remastered World Map, Waving Cloth, More Options, Instruments, More Dungeons, Beyond the Walls and the Dev Tools
 console (`tp` / `tpa` between players). Each release lists its mods in `VERSION.txt`.
 
 ## Play (no Mod Manager)
@@ -35,6 +35,6 @@ With the [Dark Cloud Mod Manager](https://github.com/rebell0w/dark-cloud-mod-man
 press **Co-op Build & Play**. It builds co-op from every enabled mod made for co-op, leaves the rest out
 (it lists them), and writes `Modded Co-op.zip` to send to a friend.
 
-In co-op: only player 1 plays an instrument (from the controller; a PC or MIDI keyboard only makes sound), fishing
-uses the town ponds (no river or placed spots, dungeon fishing or boat), Georama Plus parts show where the host placed
-them in single player, and Beyond the Walls plays without its own music.
+In co-op: only player 1 plays an instrument (from the controller; a PC or MIDI keyboard only makes sound), a
+dungeon floor keeps running while you fish it, Georama Plus has no mouse building, undo, zoom or grid, and Beyond the
+Walls plays without its own music.
