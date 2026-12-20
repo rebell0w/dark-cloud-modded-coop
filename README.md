@@ -4,7 +4,7 @@
 Dark Cloud, by Jepjr) built with mods from [dark-cloud-mods](https://github.com/rebell0w/dark-cloud-mods):
 Modern Grass & Relief, HD and Remastered Textures, Shader Packs, Seasons, Weather, Distant Hills, Game Fixes,
 Modern Movement, Modern Camera, First Person Combat, Modern Sky, Companions of Terra, Fishing Overhaul, Georama Plus,
-Norune Farmyard, Remastered World Map, Waving Cloth, Jiggle Physics, Water Remaster, Holstered Weapons, Green Cloud, More Options, Instruments, More Dungeons, Beyond the Walls and the Dev Tools
+Norune Farmyard, Remastered World Map, Waving Cloth, Jiggle Physics, Water Remaster, Holstered Weapons, Green Cloud, More Options, Instruments, More Dungeons, Beyond the Walls, Open World, Ride Dran, Celestial Terra and the Dev Tools
 console (`tp` / `tpa` between players). Each release lists its mods in `VERSION.txt`.
 
 ## Play (no Mod Manager)
@@ -17,7 +17,10 @@ console (`tp` / `tpa` between players). Each release lists its mods in `VERSION.
    (`port\run\data_gfx`: your game data, the texture packs and the mods' own models and maps) in a window of its own;
    close any other Dark Cloud that is running first.
 
-Both players need the **same release**: the game only links when the builds match.
+Both players need the **same release**: the game only links when the builds match. If they don't, the joining player's
+title screen says which mods and versions are missing (**MULTIPLAYER > MODS** has the whole list, and the mods in your own
+game) and offers to download the host's version: press Cross twice, and the game closes, gets it from **Releases**, keeps
+your `save` and starts again. That works for versions posted there; for a host's own build, ask them for their zip.
 
 **Crash reports** (you choose, asked once): if the game crashes, a report zip is saved in `save\crash-reports` (both
 players' logs, the version and where it crashed; IP addresses and your Windows user name taken out) and its folder
