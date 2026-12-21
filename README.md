@@ -4,7 +4,7 @@
 Dark Cloud, by Jepjr) built with mods from [dark-cloud-mods](https://github.com/rebell0w/dark-cloud-mods):
 Modern Grass & Relief, HD and Remastered Textures, Shader Packs, Seasons, Weather, Distant Hills, Game Fixes,
 Modern Movement, Modern Camera, First Person Combat, Modern Sky, Companions of Terra, Fishing Overhaul, Georama Plus,
-Norune Farmyard, Remastered World Map, Waving Cloth, Jiggle Physics, Water Remaster, Holstered Weapons, Green Cloud, More Options, Instruments, More Dungeons, Beyond the Walls, Open World, Ride Dran, Celestial Terra and the Dev Tools
+Norune Farmyard, Remastered World Map, Waving Cloth, Jiggle Physics, Water Remaster, Holstered Weapons, Green Cloud, More Options, Instruments, More Dungeons, Beyond the Walls, Open World, Ride Dran, Celestial Terra, Character Overhaul, Weapon Remaster and the Dev Tools
 console (`tp` / `tpa` between players). Each release lists its mods in `VERSION.txt`.
 
 ## Play (no Mod Manager)
