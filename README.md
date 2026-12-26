@@ -1,5 +1,7 @@
 # Dark Cloud Modded Co-op
 
+**[Join the Discord](https://discord.gg/QbbnSPR5p)** for help, news and people to play with.
+
 [Dark Cloud Co-op](https://github.com/Jepjr/Dark-Cloud-Co-op) (online co-op for the Chronicle PC port of
 Dark Cloud, by Jepjr) built with mods from [dark-cloud-mods](https://github.com/rebell0w/dark-cloud-mods):
 Modern Grass & Relief, HD and Remastered Textures, Shader Packs, Seasons, Weather, Distant Hills, Game Fixes,
